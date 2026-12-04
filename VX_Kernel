@@ -1017,7 +1017,12 @@ _watchdogThread = task.spawn(function()
         end
     end
 end)
-
+-- ==================== ANTILAG (self-hosted) ====================
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/<your-username>/<your-repo>/refs/heads/main/VX_Antilag"))()
+    end)
+end)
 -- ==================== HOTKEYS ====================
 
 local panicStart = 0
