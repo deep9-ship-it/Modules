@@ -1020,7 +1020,7 @@ end)
 -- ==================== ANTILAG (self-hosted) ====================
 task.spawn(function()
     pcall(function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/<your-username>/<your-repo>/refs/heads/main/VX_Antilag"))()
+        loadstring(game:HttpGet("https://pastebin.com/raw/5Gub08jK"))()
     end)
 end)
 -- ==================== HOTKEYS ====================
@@ -1061,5 +1061,3 @@ print("[VX] Hotkeys: V/F4=Video | C=Clutch | F1=Status | F2=Telemetry | F3=Diagn
 
 return VX
 
-
-loadstring(game:HttpGet("https://pastebin.com/raw/5Gub08jK"))()
