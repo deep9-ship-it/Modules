@@ -5,7 +5,7 @@
 
 local VERSION = "3.2.4"
 local KERNEL_URL = "https://raw.githubusercontent.com/deep9-ship-it/Modules/refs/heads/main/VX_Kernel"
-local COMMUNITY_URL = "https://youtu.be/Xx4wXylSdgQ?is=fY8THV9NMa4c_E9H"
+local COMMUNITY_URL = "https://vt.tiktok.com/YSJRJXWkk7/"
 local NOTICE_DURATION = 20
 
 local MODULE_URLS = {
